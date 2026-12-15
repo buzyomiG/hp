@@ -91,6 +91,8 @@ Apri_zhtw: [最佳角度]
 
 ###  [Releas Note][link-0]
 
+[2026-11-22 bestangle(iPhone) Ver.1.1.1 Release]({% post_url 2026-11-22-bestangle(iPhone)1.1.1_jp %})
+
 [2026-10-20 bestangle(iPhone) Ver.1.1.0 Release]({% post_url 2026-10-20-bestangle(iPhone)1.1.0_jp %})
 
 [2026-09-25 bestangle(iPhone) Ver.1.0.1 Release]({% post_url 2026-09-25-bestangle(iPhone)1.0.1_jp %})
