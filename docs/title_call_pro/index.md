@@ -58,6 +58,10 @@ Title Call Pro: The app calls the title of the web page
 
 
 ###  [Releas Note][link-0]
+
+
+[2026-12-11 Ver.1.2.2 Release]({% post_url 2026-12-11-titlecallPro(iPhone)1.2.2_jp %})
+
 [2026-09-29 Ver.1.2.1 Release]({% post_url 2026-09-29-titlecallPro(iPhone)1.2.1_jp %})
 
 [2026-09-11 Ver.1.2.0 Release]({% post_url 2026-09-11-titlecallPro(iPhone)1.2.0_jp %})

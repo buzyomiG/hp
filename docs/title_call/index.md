@@ -52,6 +52,8 @@ Title Call: The app calls the title of the web page
 
 ###  [Releas Note][link-0]
 
+[2026-12-11 Ver.2.3.2 Release]({% post_url 2026-12-11-titlecall(iPhone)2.3.2_jp %})
+
 [2026-09-29 Ver.2.3.1 Release]({% post_url 2026-09-29-titlecall(iPhone)2.3.1_jp %})
 
 [2026-09-11 Ver.2.3.0 Release]({% post_url 2026-09-11-titlecall(iPhone)2.3.0_jp %})
